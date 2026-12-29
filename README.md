@@ -2,12 +2,24 @@
 
 Thunderbirds of 1989 for the ZX Spectrum, by Teque Software for Grandslam, as a program of its own for the ZX Spectrum Next. It is the same game: the same four missions, rooms, rules, passwords, messages and music as the Spectrum +3 version. The pictures have 256 colours, and the people and things move smoothly at 50 or 60 pictures a second. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+<img src="docs/screenshots/sub-crash.png" width="256" height="192" alt="Alan beside Thunderbird 4 in the submarine"> <img src="docs/screenshots/mine-rescue.png" width="256" height="192" alt="Alan and Brains at the start of the mine"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The title of the game">
+
 1. **Mine Rescue**: Alan and Brains must find the way out of a mine that fills with water.
 2. **Sub Crash**: Alan and Gordon pump a submarine dry and shut its reactor down.
 3. **Bank Job**: Lady Penelope and Parker get secret papers out of a bank.
 4. **Evil Hood**: Scott and Virgil stop a missile and take a film back.
 
 Each mission needs both of its characters. Many things work only when one of them helps the other.
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Thunderbirds Enhancer](https://spun.nextbestnetwork.com/catalogue/vl1f1e). On a Next with SPUN:
+
+```
+.spun get vl1f1e
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/vl1f1e/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/thunderbirds](https://www.stalepixels.com/dev/spooge/thunderbirds/).
 
 ## What is different from the original
 

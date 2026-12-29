@@ -1,0 +1,12 @@
+view.c
+sprites.c
+panel.c
+pages.c
+dress.c
+../paint/paint.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_hide_all.c
+../../lib/gitinit2gameshit/src/copper/sp_copper_mode.c
+line.c
